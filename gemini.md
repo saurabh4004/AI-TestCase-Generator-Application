@@ -48,4 +48,11 @@
 1. **Local-First**: All processing must happen locally via Ollama. No external API calls to cloud LLMs.
 2. **Template-Driven**: Test cases must be generated using a strict, pre-defined template to ensure consistency.
 3. **Stateless Processing**: Each request is independent. The system does not need to maintain long-term conversation history for this V1.
-4. **Error Resilience**: If Ollama fails or returns malformed data, the UI must show a friendly error message, not a raw stack trace.
+
+## Maintenance Log
+| Date | Version | Type | Change Description |
+|------|---------|------|--------------------|
+| 2026-02-18 | v1.0.0 | Release | Initial Release of Local Test Case Generator. |
+| 2026-02-18 | v1.0.0 | Config | Switched default model to `qwen2.5:0.5b` for performance optimization. |
+| 2026-02-18 | v1.0.0 | Fix | Increased Vite Proxy timeout to 5 minutes to support local CPU inference. |
+| 2026-02-18 | v1.0.0 | Feature | Added `start_app.bat` for one-click deployment. |

@@ -15,4 +15,16 @@ export default defineConfig({
       },
     },
   },
+  preview: {
+    port: 4173,
+    proxy: {
+      '/api': {
+        target: 'http://127.0.0.1:11434',
+        changeOrigin: true,
+        secure: false,
+        timeout: 300000,
+        proxyTimeout: 300000,
+      },
+    },
+  },
 })
